@@ -128,7 +128,7 @@
 
 .story-card .duration {
   font-size: 0.8rem;
-  color: var(--color-text-muted);
+  color: rgba(232, 227, 213, 0.55);
   font-family: var(--font-heading);
   letter-spacing: 0.05em;
 }
