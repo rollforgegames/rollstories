@@ -2,7 +2,7 @@ export const gnomabandistasMeta = {
   id: 'gnomabandistas',
   system: 'dnd',
   theme: 'dnd',
-  duration: 15,
+  duration: 10,
   menuScene: 'escena_ciudad.png',
 };
 

@@ -115,10 +115,10 @@
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
 }
 
-.story-card:hover {
+.story-card:not(.expanded):hover {
   transform: scale(1.02);
-  box-shadow: 0 0 24px rgba(201, 168, 76, 0.2);
-  border-color: rgba(201, 168, 76, 0.4);
+  box-shadow: 0 0 24px rgba(232, 227, 213, 0.28);
+  border-color: rgba(232, 227, 213, 0.45);
 }
 
 .story-card h2 {
@@ -201,18 +201,21 @@
 }
 
 .story-card-face .system {
-  font-family: var(--font-heading);
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
   font-size: 1rem;
-  color: var(--color-accent);
+  color: #cfc9ba;
+  background:
+    repeating-linear-gradient(0deg,
+      rgba(0, 0, 0, 0.16) 0 1px,
+      transparent 1px 3px),
+    linear-gradient(180deg, #e8e3d5 0%, #c9c2b0 55%, #9d9684 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.55));
   letter-spacing: 0.05em;
-}
-
-.story-card.theme-dnd .story-card-face .system {
-  font-family: 'Cinzel Decorative', serif;
-}
-
-.story-card.theme-dnd .duration {
-  font-family: 'Cinzel Decorative', serif;
+  text-transform: uppercase;
 }
 
 /* ── Tablet ───────────────────────────────────────────── */

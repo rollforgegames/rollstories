@@ -115,10 +115,10 @@ export default {
     },
   },
   systems: {
-    dnd: 'Dungeons & Dragons',
-    vampire: 'Vampire: The Masquerade',
-    cyberpunk: 'Cyberpunk',
-    cthulhu: 'The Call of Cthulhu',
+    dnd: 'Подземелья и драконы',
+    vampire: 'Вампиры: Маскарад',
+    cyberpunk: 'Киберпанк',
+    cthulhu: 'Зов Ктулху',
   },
   common: {
     newGame: 'Новая игра',
